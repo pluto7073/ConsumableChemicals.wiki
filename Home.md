@@ -20,4 +20,4 @@ dependencies {
 chemicals_version=1.0.5
 ```
 
-Up next: [Creating a Chemical Handler](creating_a_chemical_handler)
+Up next: [Creating a Chemical Handler](Creating a Chemical Handler)
